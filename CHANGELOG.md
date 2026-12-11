@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.84.0 - 2026-12-11
+### Changed
+- Update DOT SDK to 9.12.1.
+
 ## 4.83.0 - 2026-11-10
 ### Changed
 - Update DOT SDK to 9.11.0.
