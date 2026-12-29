@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.85.0 - 2026-12-29
+### Added
+- New sample: Thumb Auto Capture with transformation.
+
+### Changed
+- Update DOT SDK to 9.13.0.
+
 ## 4.84.0 - 2026-12-11
 ### Changed
 - Update DOT SDK to 9.12.1.

@@ -46,6 +46,10 @@
             android:id="@+id/action_HomeFragment_to_BasicFingersAutoCaptureFragment"
             app:destination="@id/BasicFingersAutoCaptureFragment" />
 
+        <action
+            android:id="@+id/action_HomeFragment_to_BasicThumbAutoCaptureFragment"
+            app:destination="@id/BasicThumbAutoCaptureFragment" />
+
     </fragment>
 
     <fragment
@@ -225,5 +229,24 @@
         android:name="com.innovatrics.dot.samples.fingersautocapture.FingersAutoCaptureResultFragment"
         android:label="@string/navigation_destination_fingers_auto_capture"
         tools:layout="@layout/fragment_fingers_auto_capture_result" />
+
+    <fragment
+        android:id="@+id/BasicThumbAutoCaptureFragment"
+        android:name="com.innovatrics.dot.samples.thumbautocapture.BasicThumbAutoCaptureFragment"
+        android:label="@string/navigation_destination_thumb_auto_capture"
+        tools:layout="@layout/dot_fingers_fragment_thumb_auto_capture">
+
+        <action
+            android:id="@+id/action_BasicThumbAutoCaptureFragment_to_ThumbAutoCaptureResultFragment"
+            app:destination="@id/ThumbAutoCaptureResultFragment"
+            app:popUpTo="@id/HomeFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/ThumbAutoCaptureResultFragment"
+        android:name="com.innovatrics.dot.samples.thumbautocapture.ThumbAutoCaptureResultFragment"
+        android:label="@string/navigation_destination_thumb_auto_capture"
+        tools:layout="@layout/fragment_thumb_auto_capture_result" />
 
 </navigation>

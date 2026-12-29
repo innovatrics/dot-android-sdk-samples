@@ -27,8 +27,9 @@
 -keep class com.innovatrics.dot.fingers.autocapture.FingersAutoCaptureResult { *; }
 -keep class com.innovatrics.dot.fingers.detection.DetectionPosition { *; }
 -keep class com.innovatrics.dot.fingers.detection.FingerDetector$Finger { *; }
--keep class com.innovatrics.dot.fingers.quality.FingersImageQuality { *; }
--keep class com.innovatrics.dot.fingers.quality.FingersQuality { *; }
+-keep class com.innovatrics.dot.fingers.quality.FingerImageQuality { *; }
+-keep class com.innovatrics.dot.fingers.quality.FingerQuality { *; }
+-keep class com.innovatrics.dot.fingers.thumb.autocapture.ThumbAutoCaptureResult { *; }
 -keep class com.innovatrics.dot.image.Image { *; }
 -keep enum com.innovatrics.dot.image.ImageFormat { *; }
 -keep class com.innovatrics.dot.image.ImageSize { *; }
@@ -73,3 +74,4 @@
 -keep class com.innovatrics.dot.samples.fingersautocapture.FingersAutoCaptureResult { *; }
 -keep class com.innovatrics.dot.samples.nfcreading.NfcReadingResult { *; }
 -keep class com.innovatrics.dot.samples.palmautocapture.PalmAutoCaptureResult { *; }
+-keep class com.innovatrics.dot.samples.thumbautocapture.ThumbAutoCaptureResult { *; }

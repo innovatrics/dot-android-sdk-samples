@@ -20,6 +20,7 @@ A collection of quickstart samples demonstrating the IDV Android SDK. [Read more
 | **Multi-Range Liveness**        | Basic component sample.                                                                                                  |
 | **Palm Auto Capture**           | Basic component sample.                                                                                                  |
 | **Fingers Auto Capture**        | Combination of Fingers Auto Capture component and Finger to Fingerprint Transformer component.                           |
+| **Thumb Auto Capture**          | Combination of Thumb Auto Capture component and Finger to Fingerprint Transformer component.                             |
 
 In case when the samples do not work because of the expired IDV license, please contact `sales@innovatrics.com` in order to obtain a new license file.
 

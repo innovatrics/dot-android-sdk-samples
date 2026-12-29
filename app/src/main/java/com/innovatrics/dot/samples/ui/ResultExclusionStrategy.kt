@@ -9,6 +9,7 @@ class ResultExclusionStrategy : ExclusionStrategy {
     private val excludeFieldNames = listOf(
         "a",
         "debugInfo",
+        "statistics",
     )
     private val excludeClasses = listOf(
         Bitmap::class.java,

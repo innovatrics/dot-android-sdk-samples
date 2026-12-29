@@ -17,6 +17,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
     private lateinit var multiRangeLivenessStartButton: Button
     private lateinit var palmAutoCaptureStartButton: Button
     private lateinit var fingersAutoCaptureStartButton: Button
+    private lateinit var thumbAutoCaptureStartButton: Button
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
@@ -30,6 +31,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         setupMultiRangeLivenessStartButton()
         setupPalmAutoCaptureStartButton()
         setupFingersAutoCaptureStartButton()
+        setupThumbAutoCaptureStartButton()
     }
 
     private fun setViews(view: View) {
@@ -42,6 +44,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         multiRangeLivenessStartButton = view.findViewById(R.id.multirange_liveness_start)
         palmAutoCaptureStartButton = view.findViewById(R.id.palm_auto_capture_start)
         fingersAutoCaptureStartButton = view.findViewById(R.id.fingers_auto_capture_start)
+        thumbAutoCaptureStartButton = view.findViewById(R.id.thumb_auto_capture_start)
     }
 
     private fun setupDocumentAutoCaptureStartButton() {
@@ -95,6 +98,12 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
     private fun setupFingersAutoCaptureStartButton() {
         fingersAutoCaptureStartButton.setOnClickListener {
             findNavController().navigate(R.id.action_HomeFragment_to_BasicFingersAutoCaptureFragment)
+        }
+    }
+
+    private fun setupThumbAutoCaptureStartButton() {
+        thumbAutoCaptureStartButton.setOnClickListener {
+            findNavController().navigate(resId = R.id.action_HomeFragment_to_BasicThumbAutoCaptureFragment)
         }
     }
 }
